@@ -56,4 +56,4 @@ Different tree depths were also tested to understand overfitting.
 Titanic_Survival_Prediction.ipynb
 
 ## Author
-Your Name
+M.Rama Charitha
